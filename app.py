@@ -6,12 +6,12 @@ import joblib
 st.set_page_config(page_title="Fraud Detector", page_icon="💳", layout="centered")
 
 # ---- LOAD MODEL & SCALER ----
-model = joblib.load("notebook/fraud_model.pkl")
-scaler = joblib.load("notebook/scaler.pkl")
+model = joblib.load("model/fraud_model.pkl")
+scaler = joblib.load("model/scaler.pkl")
 
 # ---- LOAD DATASET (for random sample feature) ----
 try:
-    dataset = pd.read_csv("notebook/creditcard.csv")
+    dataset = pd.read_csv("dataset/creditcard.csv")
     dataset_loaded = True
 except FileNotFoundError:
     dataset_loaded = False
